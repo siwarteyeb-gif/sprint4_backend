@@ -1,0 +1,12 @@
+com\nadhem\produits\repos\GenreRepository.class
+com\nadhem\produits\repos\ParfumRepository.class
+com\nadhem\produits\entities\Genre.class
+com\nadhem\produits\service\ParfumService.class
+com\nadhem\produits\restcontrollers\ParfumRESTController.class
+com\nadhem\produits\security\SecurityConfig$1.class
+com\nadhem\produits\security\SecurityConfig.class
+com\nadhem\produits\security\KeycloakRoleConverter.class
+com\nadhem\produits\ProduitsApplication.class
+com\nadhem\produits\entities\Parfum.class
+com\nadhem\produits\service\ParfumServiceImpl.class
+com\nadhem\produits\entities\ParfumProjection.class
